@@ -1,0 +1,25 @@
+Package: UnimodTests
+Type: Package
+Title: Tests for Umbrella Alternatives in One-Way Heteroscedastic ANOVA
+Version: 0.1.0
+Authors@R: 
+    person("Subha", "Halder",
+           email = "sb.halder123456@gmail.com",
+           role = c("aut", "cre"))
+Description: Implements two tests (MBT and UniLRT) for testing equality
+    of means against unimodal (umbrella-shaped) alternatives in
+    heteroscedastic one-way ANOVA models. The test statistics are
+    constructed from standardized adjacent mean differences and a
+    likelihood ratio test statistic, with the unimodal peak either
+    supplied or estimated. 
+    Critical values are obtained via parametric bootstrap resampling
+    under the null hypothesis. MBT uses the mean of standardized
+    adjacent differences; UniLRT uses maximum likelihood estimators
+    under the null and full parameter space.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports:
+    stats,
+    Iso
+RoxygenNote: 7.3.3
